@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Chặn mọi kết nối mạng từ mã của app: dữ liệu tiền bạc không thể bị gửi đi. -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="Sổ thu chi cá nhân chạy trên trình duyệt, dữ liệu nằm trên máy bạn.">
+<meta name="theme-color" content="#0B3F5C">
+<title>Sổ Chi Tiêu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#view">Tới nội dung chính</a>
+<div class="shell">
+  <nav id="nav" aria-label="Mục chính"></nav>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="tip" aria-hidden="true"></div>
+<noscript>App cần JavaScript để chạy. Hãy bật JavaScript trong trình duyệt rồi tải lại trang.</noscript>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
